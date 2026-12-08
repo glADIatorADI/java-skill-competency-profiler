@@ -5,7 +5,7 @@ A terminal-based Java application for managing candidate records, administering 
 ## Impact & Highlights
 * **Adaptive Multi-Language Quizzing:** Evaluates candidates across C++, Java, and Python with automated scoring and competency classification.
 * **Streamlined Data Processing:** Leverages Java `ArrayList` collections and the Stream API for clean filtering, performance calculations, and result generation.
-* **Modular CLI Architecture:** Provides a lightweight, self-contained console workflow (`pblPrjMentorMentee.java`) for structured talent profiling.
+* **Modular CLI Architecture:** Provides a lightweight, self-contained console workflow (`skillCandidate.java`) for structured talent profiling.
 
 ## Technology Stack
 * **Language:** Java
